@@ -368,6 +368,4 @@ uses `aria-disabled` while a request is in flight, so it stays focusable.
 - **Connect:**
   [LinkedIn Profile](https://www.linkedin.com/in/kishan-sah-b97a73315/)
 
-## Licence
 
-MIT. See [LICENSE](LICENSE).
