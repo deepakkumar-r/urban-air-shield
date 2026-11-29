@@ -360,12 +360,5 @@ uses `aria-disabled` while a request is in flight, so it stays focusable.
   takes part.
 - **General guidance only.** The assistant does not diagnose or prescribe.
 
-## Founder & Author
-
-**Kishan Sah**
-
-- **Role:** Founder, Lead Architect & Developer of Breath Shield
-- **Connect:**
-  [LinkedIn Profile](https://www.linkedin.com/in/kishan-sah-b97a73315/)
 
 
